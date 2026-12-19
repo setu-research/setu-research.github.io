@@ -1,7 +1,7 @@
 # Lab members, shown on the members page in this order.
 #
 # Each person can (and should) check and edit their own entry:
-#   name, initials (shown when there is no photo), role in the lab, current position,
+#   name, initials (shown when there is no photo), role in the lab (everyone is a Member), current position,
 #   interests, and links. To add a photo, put it in assets/img/members/ and set photo: <file name>.
 #
 # Entries were first filled in from each person's public academic profiles (December 2026).
@@ -9,7 +9,7 @@
 
 - name: S M Asiful Huda
   initials: SA
-  role: Founder
+  role: Member
   position: PhD candidate, MSCA Doctoral Network TUAI
   affiliation: University of Naples Federico II, Italy
   interests: [Federated and decentralised learning, Graph neural networks, Machine unlearning, Trustworthy AI]
@@ -19,7 +19,7 @@
 
 - name: Ahmadun Nabi
   initials: AN
-  role: Founding member
+  role: Member
   position: Researcher # CHECK: current role
   affiliation: Trinity College Dublin, Ireland # CHECK: taken from LinkedIn headline
   interests: [Aerial and edge computing, Computation offloading, Resource allocation, Machine learning for networks]
@@ -28,7 +28,7 @@
 
 - name: S M Wahidur Rahman
   initials: WR
-  role: Founding member
+  role: Member
   position: Researcher, School of Electrical Engineering and Computer Science # CHECK: degree or position
   affiliation: Gwangju Institute of Science and Technology (GIST), South Korea
   interests: [Large language models, Retrieval-augmented generation, LLM agents, Hyperspectral imaging]
@@ -38,7 +38,7 @@
 
 - name: Md Shahriar Uzzal # CHECK: spelling ("Shariar" vs "Shahriar")
   initials: SU
-  role: Founding member
+  role: Member
   position: Research Assistant
   affiliation: Chosun University, South Korea
   interests: [Privacy-preserving image retrieval, Perceptual encryption, Secure cloud computing, 6G communication]
@@ -47,7 +47,7 @@
 
 - name: Md Al Amin
   initials: AA
-  role: Founding member
+  role: Member
   position: PhD student, Department of Computer Engineering
   affiliation: Chosun University, South Korea
   interests: [Computer vision, Fine-grained visual classification, Medical image analysis, Deep learning architectures]
@@ -56,7 +56,7 @@
 
 - name: Tanmay Baidya
   initials: TB
-  role: Founding member
+  role: Member
   position: M.Sc. in Computer Engineering (2025) # CHECK: current position
   affiliation: Chosun University, South Korea
   interests: [Mobile edge computing, UAV networks, Offloading and caching, Resource allocation for the metaverse]
@@ -64,10 +64,19 @@
 
 - name: Ayesha Akter Lata
   initials: AL
-  role: Founding member
+  role: Member
   position: Assistant Professor, Department of Computer Science and Engineering
   affiliation: University of Liberal Arts Bangladesh (ULAB), Dhaka
   interests: [Wireless sensor networks, Reinforcement-learning-based routing, Image security, Brain MRI analysis]
   links:
     - { label: ULAB profile, url: "https://ulab.edu.bd/faculty/ayesha-akter-lata-phd" }
     - { label: ORCID, url: "https://orcid.org/0000-0003-4041-0920" }
+
+- name: Shudha Tasnim Iqbal
+  initials: SI
+  role: Member
+  position: PhD student, Neurophotonics Laboratory, Department of Biomedical Engineering
+  affiliation: Gwangju Institute of Science and Technology (GIST), South Korea
+  interests: [Bio-inspired vision systems, Optical design, Medical imaging, Biomedical diagnostics]
+  links:
+    - { label: Lab profile, url: "https://neurophotonics.gist.ac.kr/prog/gsPerson/neurophotonics/S/view.do" }
