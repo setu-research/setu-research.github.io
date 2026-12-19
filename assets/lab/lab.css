@@ -1,0 +1,164 @@
+/* Lab pages: small additions on top of al-folio, using its colour variables so light and dark mode both work.
+   Kept outside assets/css/ on purpose: al-folio's deploy runs PurgeCSS on that folder. */
+
+.lab-tagline {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin: 0.5rem 0 1.25rem;
+}
+
+.network-hero {
+  margin: 0.25rem 0 1.5rem;
+  border-radius: 8px;
+  touch-action: pan-y;
+}
+.network-hero canvas {
+  display: block;
+  width: 100%;
+}
+
+/* Cards (research themes, offers, members) */
+.lab-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  margin: 1rem 0 1.75rem;
+}
+.lab-card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+  background: var(--global-card-bg-color, var(--global-bg-color));
+}
+.lab-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.4rem;
+  color: var(--global-theme-color);
+}
+.lab-card p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+.lab-card .lab-who {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  color: var(--global-text-color-light);
+}
+
+/* Members */
+.lab-member {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+.lab-avatar {
+  flex: 0 0 64px;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+  color: var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--global-theme-color) 35%, transparent);
+}
+.lab-member h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--global-text-color);
+}
+.lab-role {
+  display: inline-block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--global-theme-color);
+  margin-bottom: 0.15rem;
+}
+.lab-pos {
+  font-size: 0.88rem;
+  margin: 0.2rem 0 0;
+}
+.lab-aff {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin: 0;
+}
+.lab-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.lab-tags li {
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color-light);
+}
+.lab-links {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+.lab-links a + a::before {
+  content: "·";
+  margin: 0 0.4rem;
+  color: var(--global-text-color-light);
+}
+
+/* Call-out box */
+.lab-callout {
+  border-left: 3px solid var(--global-theme-color);
+  background: color-mix(in srgb, var(--global-theme-color) 6%, transparent);
+  padding: 0.9rem 1.1rem;
+  border-radius: 0 8px 8px 0;
+  margin: 1.25rem 0 1.75rem;
+}
+.lab-callout p:last-child {
+  margin-bottom: 0;
+}
+.lab-button {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  background: var(--global-theme-color);
+  color: var(--global-bg-color) !important;
+  font-weight: 500;
+  text-decoration: none !important;
+}
+
+/* Numbered steps */
+.lab-steps {
+  counter-reset: step;
+  list-style: none;
+  padding: 0;
+}
+.lab-steps li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 2.4rem;
+  margin-bottom: 0.9rem;
+}
+.lab-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1.7rem;
+  height: 1.7rem;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 1.7rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--global-theme-color);
+  border: 1px solid var(--global-theme-color);
+}
