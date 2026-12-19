@@ -19,20 +19,20 @@ If the organisation name is not `setu-research`, change one line in `_config.yml
 
 ## 3. Turn on the site
 
-1. **Settings → Actions → General → Workflow permissions**: choose *Read and write permissions*, save.
+1. **Settings → Actions → General → Workflow permissions**: choose _Read and write permissions_, save.
 2. Wait for the **Deploy site** action to finish (Actions tab, about 5 minutes).
-3. **Settings → Pages**: Source *Deploy from a branch*, branch `gh-pages`, folder `/ (root)`, save.
+3. **Settings → Pages**: Source _Deploy from a branch_, branch `gh-pages`, folder `/ (root)`, save.
 
 ## Everyday edits
 
-| To change | Edit |
-| --- | --- |
-| Lab name | `title:` in `_config.yml` (all pages use it) |
-| Members | `_data/members.yml` (photos: `assets/img/members/`, then `photo: name.jpg`) |
-| News | add a file to `_news/` like `lab_launch.md` |
-| Papers | add BibTeX to `_bibliography/papers.bib` |
-| Application form | `apply_url:` at the top of `_pages/mentorship.md` |
-| Lab email / GitHub | `_data/socials.yml`, then `social: true` in `_pages/about.md` |
+| To change          | Edit                                                                        |
+| ------------------ | --------------------------------------------------------------------------- |
+| Lab name           | `title:` in `_config.yml` (all pages use it)                                |
+| Members            | `_data/members.yml` (photos: `assets/img/members/`, then `photo: name.jpg`) |
+| News               | add a file to `_news/` like `lab_launch.md`                                 |
+| Papers             | add BibTeX to `_bibliography/papers.bib`                                    |
+| Application form   | `apply_url:` at the top of `_pages/mentorship.md`                           |
+| Lab email / GitHub | `_data/socials.yml`, then `social: true` in `_pages/about.md`               |
 
 Paper example for `papers.bib`:
 
